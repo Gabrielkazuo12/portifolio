@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel Kazuo - desenvolvedor | Portfólio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<header class="header">
+    <a href="#" class="logo">&lt;Gabriel Kazuo/DEV&gt;</a>
+    <nav class="nav">
+        </nav>
+
+    <div class="lang-selector">
+        <button id="lang-br" class="lang-btn active-lang" data-lang="pt" title="Português">
+            🇧🇷 </button>
+        <span>|</span>
+        <button id="lang-en" class="lang-btn" data-lang="en" title="English">
+            🇺🇸 </button>
+    </div>
+
+    <button id="mode-toggle" title="Alternar Modo Escuro/Claro">
+        <i class="fas fa-sun"></i> 
+    </button>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-content">
+        <p class="greeting" data-key="heroGreeting">Olá, eu sou</p>
+        <h1 data-key="heroName">Gabriel Kazuo</h1>
+        <p class="bio" data-key="heroBio">Amo Jogar no meu tempo livre adoro ir pra academia [Java] e [React].</p>
+        <a href="#projetos" class="btn primary-btn" data-key="heroButton">Ver Minhas Criações</a>
+        </div>
+    </section>
+
+    <section id="habilidades" class="skills section">
+        <h2>Minhas Habilidades</h2>
+        <div class="skills-grid">
+            <div class="skill-item">
+                <p>Academia</p>
+                <div class="bar-container"><div class="bar" data-percent="90"></div></div>
+            </div>
+            <div class="skill-item">
+                <p>Jogar</p>
+                <div class="bar-container"><div class="bar" data-percent="95"></div></div>
+            </div>
+             <div class="skill-item">
+                <p>Progamador</p>
+                <div class="bar-container"><div class="bar" data-percent="55"></div></div>
+            </div>
+             <div class="skill-item">
+                <p>Estudos</p>
+                <div class="bar-container"><div class="bar" data-percent="70"></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="projects section">
+        <h2>Minhas Criações Destaques</h2>
+        <div class="projects-grid">
+            <div class="project-card" style="background-image: url('Resident_Evil_Requiem_Cover_Art.jpg');">
+                <div class="project-overlay">
+                    <h3>Resident Evil Requiem</h3>
+                    <p>acompanha a analista do FBI Grace Ashcroft e o veterano Leon S. Kennedy investigando um surto bioterrorista em um hotel abandonado e nas ruínas de Raccoon City.</p>
+                    <div class="project-links">
+                        <a href="#" target="_blank" class="btn small-btn">Ver</a>
+                        <a href="#" target="_blank" class="btn small-btn outline-btn"><i class="fab fa-github"></i> Código</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" style="background-image: url(images.jpg);">
+                <div class="project-overlay">
+                    <h3>God Of War Ragnarok</h3>
+                    <p>God of War Ragnarök é a sequência da jornada de Kratos e Atreus pelos Nove Reinos nórdicos durante o Fimbulwinter (inverno de três anos) que precede o apocalipse.</p>
+                    <div class="project-links">
+                        <a href="#" target="_blank" class="btn small-btn">Ver</a>
+                        <a href="#" target="_blank" class="btn small-btn outline-btn"><i class="fab fa-github"></i> Código</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card" style="background-image: url(download.jpg);">
+                <div class="project-overlay">
+                    <h3>Fortnite</h3>
+                    <p>Jogo Battle Royale para se divertir com amigos, um jogo de ação e tiro com construção.</p>
+                    <div class="project-links">
+                        <a href="#" target="_blank" class="btn small-btn">Jogar Grátis</a>
+                        <a href="#" target="_blank" class="btn small-btn outline-btn"><i class="fab fa-github"></i> Código</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact section">
+        <h2>Vamos Trabalhar Juntos?</h2>
+        <p>Entre em contato para orçamentos, parcerias ou apenas para tomar um café.</p>
+        <form id="contact-form">
+            <input type="text" name="name" placeholder="Seu Nome" required>
+            <input type="email" name="email" placeholder="Seu Email" required>
+            <textarea name="message" placeholder="Sua Mensagem" required></textarea>
+            <button type="submit" class="btn primary-btn">Enviar Mensagem</button>
+            <p id="form-message" class="message-feedback"></p>
+        </form>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2025 Gabriel Kazuo iwazaki. Feito com paixão e código.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
